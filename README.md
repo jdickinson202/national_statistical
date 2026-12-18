@@ -1,5 +1,7 @@
 # national_statistical
-This repo holds the database of national statistical offices for all (available) countries in the world. It was compiled by Pranav Dialani, Josh Picker, Jeff Dickinson, Edward Strong and Arthur Wu as well as other staff from the Economics Discord chat:
+This repo holds the database of national statistical offices for all (available) countries in the world. The database is currently maintained by Jeffrey Dickinson.
+
+Past contributors include Pranav Dialani, Josh Picker, Edward Strong and Arthur Wu, as well as other staff from the Economics Discord chat:
 http://discord.gg/economics
 
 Please cite this database whenever possible.
